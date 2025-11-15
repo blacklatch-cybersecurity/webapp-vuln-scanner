@@ -1,4 +1,6 @@
 # HSTS 1.0 Known Hosts database for GNU Wget.
 # Edit at your own risk.
 # <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
-github.com	0	1	1761485910	31536000
+www.facebook.com	0	0	1762698907	15552000
+login.facebook.com	0	1	1762698905	15552000
+github.com	0	1	1762697511	31536000

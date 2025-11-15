@@ -136,3 +136,4 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
+alias internpush="~/intern_push.sh"

@@ -1,2 +1,16 @@
 [credential]
 	helper = store
+[safe]
+	directory = /home/blacklatchcybersecurity
+	directory = /home/blacklatchcybersecurity
+	directory = /root/Task-5-Network-Traffic-Analysis
+	directory = /root/Task-5-Network-Traffic-Analysis
+	directory = /root/Task-5-Network-Traffic-Analysis
+	directory = /root/Task-5-Network-Traffic-Analysis
+	directory = /home/blacklatchcybersecurity
+	directory = /home/blacklatchcybersecurity/Task-5-Network-Traffic-Analysis
+[user]
+	name = blacklatch-cybersecurity
+	email = blacklatch07@gmail.com
+[core]
+	excludesfile = /root/.gitignore_global
